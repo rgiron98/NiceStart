@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/gradient"
-    tools:context=".MainActivity">
+    tools:context=".Login">
 
     <ImageView
         android:id="@+id/logo"
@@ -60,21 +60,17 @@
         </EditText>
     </com.google.android.material.textfield.TextInputLayout>
     <!-- login -->
-    <com.google.android.material.textfield.TextInputLayout
-        android:id="@+id/til3"
-        android:layout_width="250dp"
-        android:layout_height="wrap_content"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@+id/til2"
-        app:startIconDrawable="@drawable/usericon">
 
-        <Button
-            android:hint="login"
-            style="@style/myButton">
-        </Button>
-    </com.google.android.material.textfield.TextInputLayout>
-
+    <Button
+        android:id="@+id/btn_login"
+        style="@style/myButton"
+        android:layout_marginTop="16dp"
+        android:onClick="openSignup"
+        android:text="login"
+        app:layout_constraintEnd_toStartOf="@+id/guideline3"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/guideline2"
+        app:layout_constraintTop_toBottomOf="@+id/til2" />
 
     <androidx.constraintlayout.widget.Guideline
         android:id="@+id/guideline2"
